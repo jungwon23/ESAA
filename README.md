@@ -19,8 +19,8 @@ BDA 제3회 채용 연계 데이터 분석 공모전
 ### 3. 학회 내 프로젝트
 | 프로젝트 | 내용 |
 |---|---|
-| [OB 겨울 프로젝트](OB/project/OB3_winter_project.ipynb) | [주제], CatBoost 기반 앙상블 분류 |
-| [YB 여름 프로젝트](project/YB2_summer_project%20(1).ipynb) | [주제], LightGBM 분류 |
+| [OB 겨울 프로젝트](OB/project/OB3_winter_project.ipynb) | 음악 추천시스템, CatBoost 기반 앙상블 분류 |
+| [YB 여름 프로젝트](project/YB2_summer_project%20(1).ipynb) | 사이버공격유형, LightGBM 분류 |
 | [미니 프로젝트 1](project/YB_2_miniproject_1.ipynb) | 영화 관객 수 데이터 분석 |
 | [미니 프로젝트 2](project/YB_2_miniproject_2.ipynb) | 와인 데이터 분류 |
 
